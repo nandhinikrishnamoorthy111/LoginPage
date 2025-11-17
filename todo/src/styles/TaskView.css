@@ -1,0 +1,82 @@
+
+
+.task-view h1 {
+margin-bottom: 20px;
+color: #feffff;
+}
+
+
+.add-task-box {
+display: flex;
+gap: 10px;
+margin-bottom: 25px;
+}
+
+
+.add-task-box input {
+flex: 1;
+padding: 10px;
+border-radius: 8px;
+border: 1px solid #ccc;
+}
+
+
+.add-task-box select,
+.add-task-box button {
+padding: 10px;
+border-radius: 8px;
+border: 1px solid #ccc;
+background: #f3f7ff;
+}
+
+
+.add-task-box button {
+background: #2564cf;
+color: white;
+cursor: pointer;
+}
+
+
+.task-list {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+ 
+  height: 100vh;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+ 
+}
+
+.modal-box button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.task-view {
+  min-height: 100vh;   /* full screen height */
+   background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  padding: 20px;
+}

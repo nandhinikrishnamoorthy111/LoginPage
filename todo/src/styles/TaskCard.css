@@ -1,0 +1,52 @@
+.task-card {
+display: flex;
+align-items: center;
+background: white;
+padding: 14px;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+.task-info {
+margin-left: 10px;
+flex: 1;
+}
+
+
+.completed {
+text-decoration: line-through;
+opacity: 0.6;
+}
+
+
+.tag {
+display: inline-block;
+padding: 2px 8px;
+margin-right: 6px;
+border-radius: 6px;
+font-size: 12px;
+}
+
+
+.mode {
+background: #ffe1e1;
+}
+
+
+.type {
+background: #e1f1ff;
+}
+.time {
+  background: #fff0c2;
+}
+
+
+
+.delete-btn {
+background: none;
+border: none;
+font-size: 20px;
+cursor: pointer;
+color: #d9534f;
+}
